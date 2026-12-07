@@ -1,1 +1,1 @@
-spec: keyscan.spec\ncopy: %%name-%name-%version.tar\n
+tar: . name=keyscan-1.0
