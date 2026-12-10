@@ -4,19 +4,34 @@ Release: alt1
 Summary: ncurses keyboard display
 License: GPL-2.0-or-later
 Group: Development/Other
-BuildRequires: autoconf automake gcc make libncurses-devel
+Packager: Avdeeva <t.avdey.01@yandex.ru>
+BuildRequires: autoconf
+BuildRequires: automake
+BuildRequires: gcc
+BuildRequires: libncurses-devel
+
 %description
 Simple ncurses key event viewer.
+
+%def_enable function_keys
+
 %prep
-%setup -q -c -T
-cp -a %{_sourcedir}/* .
+%setup -q
+
 %build
 %autoreconf
-%configure --enable-function-keys
+%configure %{subst_enable function_keys}
 %make_build
+
 %check
 %make_build check
+
 %install
 %makeinstall_std
+
 %files
 %_bindir/keyscan
+
+%changelog
+* Thu Dec 10 2026 Avdeeva <t.avdey.01@yandex.ru> 1.0-alt1
+- Initial build.
