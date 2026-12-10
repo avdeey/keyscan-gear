@@ -4,7 +4,7 @@ Release: alt1
 Summary: ncurses keyboard display
 License: GPL-2.0-or-later
 Group: Development/Other
-Packager: Avdeeva <t.avdey.01@yandex.ru>
+Packager: Avdeeva <avdeeva@altlinux.org>
 BuildRequires: autoconf
 BuildRequires: automake
 BuildRequires: gcc
@@ -33,5 +33,5 @@ Simple ncurses key event viewer.
 %_bindir/keyscan
 
 %changelog
-* Thu Dec 10 2026 Avdeeva <t.avdey.01@yandex.ru> 1.0-alt1
+* Thu Dec 10 2026 Avdeeva <avdeeva@altlinux.org> 1.0-alt1
 - Initial build.
