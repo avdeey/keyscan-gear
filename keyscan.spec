@@ -14,14 +14,14 @@ BuildRequires: libncurses-devel
 %description
 Simple ncurses key event viewer.
 
-%def_enable function_keys
+%def_enable function-keys
 
 %prep
 %setup -q
 
 %build
 %autoreconf
-%configure %{subst_enable function_keys}
+%configure %{subst_enable function-keys}
 %make_build
 
 %check
