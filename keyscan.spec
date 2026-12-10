@@ -1,6 +1,7 @@
 Name: keyscan
 Version: 1.0
 Release: alt1
+Source0: keyscan-%version.tar
 Summary: ncurses keyboard display
 License: GPL-2.0-or-later
 Group: Development/Other
